@@ -27,7 +27,7 @@ export const ENG = () => {
                         career="Software Engineer"
                         location="São Paulo - Brazil"
                         curfew="Curriculum"
-                        link="https://drive.google.com/file/d/1gNcRvS33wIyRbuCgd8uGRBR6aesoigR5/view?usp=sharing"
+                        link="https://drive.google.com/file/d/1vqPWTueubC4cSCyR43XjuPe4wG6Dg0zQ/view?usp=sharing"
                     />
                     <div className={styles.container}>
                         <Text
